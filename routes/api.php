@@ -21,6 +21,7 @@ Route::post('/login', [AuthController::class, 'login']);
 Route::middleware('auth:sanctum')->group(function () {
     Route::get('/me', [AuthController::class, 'me']);
     Route::post('/logout', [AuthController::class, 'logout']);
+    Route::post('/complete-profile', [AuthController::class, 'completeProfile']);
 
     // Admin Routes
     Route::prefix('admin')->group(function () {
